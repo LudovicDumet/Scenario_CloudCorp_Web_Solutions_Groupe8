@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Calculatrice</title>
+<link rel="stylesheet" href="/styles.css" />
+<link rel="icon" href="data:," />
+</head>
+<body>
+<main class="shell">
+<div class="phone-frame">
+<div class="notch"></div>
+<section class="calculator">
+<div class="brand">🧮 Calculatrice</div>
+<input id="display" class="display" type="text" placeholder="0" inputmode="decimal" />
+
+
+<div class="grid">
+<button id="ac" class="btn muted">AC</button>
+<button id="del" class="btn muted">DEL</button>
+<button id="percent" class="btn muted">%</button>
+<button data-key="/" class="btn op">÷</button>
+
+
+<button data-key="7" class="btn">7</button>
+<button data-key="8" class="btn">8</button>
+<button data-key="9" class="btn">9</button>
+<button data-key="*" class="btn op">×</button>
+
+
+<button data-key="4" class="btn">4</button>
+<button data-key="5" class="btn">5</button>
+<button data-key="6" class="btn">6</button>
+<button data-key="-" class="btn op">−</button>
+
+
+<button data-key="1" class="btn">1</button>
+<button data-key="2" class="btn">2</button>
+<button data-key="3" class="btn">3</button>
+<button data-key="+" class="btn op">+</button>
+
+
+<button data-key="0" class="btn span-2">0</button>
+<button data-key="." class="btn">.</button>
+<button id="equals" class="btn equals">=</button>
+</div>
+
+
+<div id="history" class="history" aria-live="polite"></div>
+</section>
+</div>
+</main>
+
+
+<script src="/app.js"></script>
+</body>
+</html>
